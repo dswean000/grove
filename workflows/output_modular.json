@@ -4,7 +4,7 @@
   "views": [
     {
       "type": "text",
-      "body": "Wed 12/09 1:57AM CT\nWed  Thu  Fri  Sat\n\u26ab\u26ab  \u26ab\ud83d\udd35  \u26ab\u26ab  \u26ab\u26ab\n\u26ab\u26aa  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
+      "body": "Wed 12/09 5:14PM CT\nWed  Thu  Fri  Sat\n\u26ab\ud83d\udd35  \u26ab\ud83d\udd35  \u26ab\u26ab  \u26ab\u26ab\n\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
     }
   ],
   "families": [
@@ -12,8 +12,8 @@
       "family": "modularLarge",
       "class": "CLKComplicationTemplateModularLargeStandardBody",
       "header": "Wed  Thu  Fri  Sat",
-      "body1": "\u26ab\u26ab  \u26ab\ud83d\udd35  \u26ab\u26ab  \u26ab\u26ab",
-      "body2": "\u26ab\u26aa  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
+      "body1": "\u26ab\ud83d\udd35  \u26ab\ud83d\udd35  \u26ab\u26ab  \u26ab\u26ab",
+      "body2": "\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
     }
   ]
 }
