@@ -4,15 +4,15 @@
   "views": [
     {
       "type": "text",
-      "body": "Tue 12/15 5:51PM CT\nTue  Wed  Thu  Fri\n\u26ab\u26ab  \u26ab\ud83d\udd35  \u26ab\ud83d\udd35  \u26ab\u26ab\n\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
+      "body": "Wed 12/16 5:04AM CT\nWed  Thu  Fri  Sat\n\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab\n\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
     }
   ],
   "families": [
     {
       "family": "modularLarge",
       "class": "CLKComplicationTemplateModularLargeStandardBody",
-      "header": "Tue  Wed  Thu  Fri",
-      "body1": "\u26ab\u26ab  \u26ab\ud83d\udd35  \u26ab\ud83d\udd35  \u26ab\u26ab",
+      "header": "Wed  Thu  Fri  Sat",
+      "body1": "\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab",
       "body2": "\u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab  \u26ab\u26ab"
     }
   ]
