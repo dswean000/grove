@@ -4,14 +4,14 @@
   "views": [
     {
       "type": "text",
-      "body": "Sun 12/20 8:02PM CT\nWatches: None\nMesoscale Active: No\n\nRain Chance: Tuesday 12/22 at 12PM (45%)\nSPC Day 1 Risk: None (Level None)\nSPC Day 2 Risk: None (Level None)\n\nMidnight High for 2026-12-23: 44\u00b0F at 0:00 (Afternoon High: 29\u00b0F)"
+      "body": "Mon 12/21 2:52AM CT\nWatches: None\nMesoscale Active: No\n\nRain Chance: Tuesday 12/22 at 04PM (54%)\nSPC Day 1 Risk: None (Level None)\nSPC Day 2 Risk: Marginal Risk (Level 3)\n\nMidnight High for 2026-12-23: 45\u00b0F at 0:00 (Afternoon High: 27\u00b0F)"
     }
   ],
   "families": [
     {
       "family": "graphicCircular",
       "class": "CLKComplicationTemplateGraphicCircularStackText",
-      "line1": "\u26ab \ud83d\udd39",
+      "line1": "\u26ab \ud83d\udfe6",
       "line2": "\u26ab \u26aa"
     }
   ]
