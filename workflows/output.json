@@ -4,15 +4,14 @@
   "views": [
     {
       "type": "text",
-      "body": "Wed 12/30 1:19AM CT\nWatches: Dense Fog Advisory issued December 29 at 8:18PM CST until December 30 at 9:00AM CST by NWS Kansas City/Pleasant Hill MO\nMesoscale Active: No\n\nRain Chance: Sunday 01/03 at 12AM (70%)\nSPC Day 1 Risk: None (Level None)\nSPC Day 2 Risk: None (Level None)\n"
+      "body": "Wed 12/30 9:25AM CT\nWatches: None\nMesoscale Active: No\n\nRain Chance: Sunday 01/03 at 12AM (70%)\nSPC Day 1 Risk: None (Level None)\nSPC Day 2 Risk: None (Level None)\n"
     }
   ],
   "families": [
     {
       "family": "graphicCircular",
       "class": "CLKComplicationTemplateGraphicCircularStackText",
-      "line1": "\u26ab \u26ab",
-      "line2": "\ud83d\udfe1 \u26ab"
+      "line1": "09:25"
     }
   ]
 }
