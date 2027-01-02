@@ -4,7 +4,7 @@
   "views": [
     {
       "type": "text",
-      "body": "Sat 01/02 1:13AM CT\nWatches: None\nMesoscale Active: No\n\nRain Chance: Sunday 01/03 at 01AM (49%)\nSPC Day 1 Risk: Non-Severe T-Storms (Level 2)\nSPC Day 2 Risk: Non-Severe T-Storms (Level 2)\n"
+      "body": "Sat 01/02 8:36AM CT\nWatches: None\nMesoscale Active: No\n\nRain Chance: Sunday 01/03 at 03AM (37%)\nSPC Day 1 Risk: Non-Severe T-Storms (Level 2)\nSPC Day 2 Risk: Non-Severe T-Storms (Level 2)\n\nMidnight High for 2027-01-03: 58\u00b0F at 11:00 (Afternoon High: 57\u00b0F)"
     }
   ],
   "families": [
@@ -12,7 +12,7 @@
       "family": "graphicCircular",
       "class": "CLKComplicationTemplateGraphicCircularStackText",
       "line1": "\ud83d\udfe9 \ud83d\udfe6",
-      "line2": "\u26ab \u26ab"
+      "line2": "\u26ab \u26aa"
     }
   ]
 }
